@@ -19,7 +19,7 @@ Open `index.html` in a browser, or put the whole folder on any web host (Vercel,
 
 ## Add an experiment
 
-1. Add a row to `js/catalogue.js` with its class (`cls`), subject, unit, number and title.
+1. Add a row to `js/catalogue.js` with its class (`cls`), subject, unit, number and title. The left panel and the class page pick it up from there.
 2. Create `js/labs/<id>.js`. Copy an existing one and keep the same parts: aim, picture, needs, html, table, learn, quiz, teacher and mount.
 3. Add a `<script>` line for it in `index.html`, before `js/app.js`.
 
